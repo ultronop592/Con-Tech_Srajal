@@ -3,6 +3,7 @@ from __future__ import annotations
 import importlib
 import json
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -69,16 +70,39 @@ def build_messages(clause: str) -> list[dict[str, str]]:
     ]
 
 
+def build_train_messages(clause: str) -> list[dict[str, str]]:
+    return [
+        {
+            "role": "user",
+            "content": (
+                "Simplify this Indian rental agreement clause into plain English. "
+                "Use 1-2 short sentences. Start with You/Your landlord/This means. "
+                f"No legal jargon.\n\nClause:\n{clause}"
+            ),
+        }
+    ]
+
+
+ABBREV_PATTERN = re.compile(
+    r"\b(Rs|No|Mr|Mrs|Ms|Dr|St|Sec|Art|etc|vs|i\.e|e\.g)\.",
+    re.IGNORECASE,
+)
+
+
+def _split_first_sentence(text: str) -> str:
+    protected = ABBREV_PATTERN.sub(r"\1<DOT>", text)
+    protected = re.sub(r"(\d)\.(\d)", r"\1<DOT>\2", protected)
+    parts = re.split(r"[.!?]+(?=\s+|$)", protected)
+    first = parts[0].strip() if parts else protected.strip()
+    return first.replace("<DOT>", ".")
+
+
 def postprocess_output(text: str, clause: str) -> str:
     cleaned = " ".join(text.split())
     if not cleaned:
         return ""
 
-    # Keep only first sentence to enforce one-sentence output.
-    sentence = cleaned
-    split_parts = sentence.replace("!", ".").replace("?", ".").split(".")
-    if split_parts:
-        sentence = split_parts[0].strip()
+    sentence = _split_first_sentence(cleaned)
 
     replacements = [
         ("lessee", "tenant"),
