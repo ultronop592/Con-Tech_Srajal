@@ -101,6 +101,17 @@ Small language models (270M parameters) require explicit safeguards to prevent f
 
 ---
 
+## 📊 Reproducing the Benchmark
+
+1. Set `HF_TOKEN` (with access to `google/gemma-3-270m-it`) in `backend/.env` and install backend dependencies (`pip install -r backend/requirements.txt`).
+2. Run the 2×2 held-out vs. training evaluation (greedy decoding, `seed=42`):
+   ```bash
+   python benchmark/run_heldout_eval.py
+   ```
+3. Inspect [EVALUATION.md](EVALUATION.md), [benchmark/leakage_report.json](benchmark/leakage_report.json), and [benchmark/eval_results_v2.json](benchmark/eval_results_v2.json).
+
+---
+
 ## 👥 Team
 
 - Shivam Singh
