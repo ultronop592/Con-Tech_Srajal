@@ -1,0 +1,87 @@
+{
+  "training_file": "backend/data/training/train_sft.jsonl",
+  "total_training_rows": 186,
+  "unique_training_clauses": 186,
+  "data_quality_report_clause_records": 113,
+  "eval_report_file": "backend/outputs/reports/model_comparison.jsonl",
+  "total_evaluated_clauses": 8,
+  "exact_overlap_count": 0,
+  "near_duplicate_overlap_count_jaccard_ge_0_6": 7,
+  "train_val_test_split_exists": false,
+  "readme_metrics_code_exists": false,
+  "notes": "No script in the repository computes the 35%/98% or 42%/95% metrics reported in README.md. The only recorded evaluation (model_comparison.jsonl) scored 8 clauses, 7 of which have Jaccard >= 0.60 with train_sft.jsonl (and the 8th, eval_008, is a shortened variant of train_sft row 7 with Jaccard 0.44).",
+  "per_clause_matches": [
+    {
+      "eval_id": "eval_001",
+      "eval_clause": "The Licensee shall pay monthly license fees on or before the 5th day of each month and delay beyond 7 days shall attract penalty.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.7241,
+      "matched_train_index": 0,
+      "matched_train_clause": "The Licensee shall pay monthly license fees on or before the 5th day of each calendar month. Delay in payment beyond 7 days shall attract a penalty of Rs. 100 per day."
+    },
+    {
+      "eval_id": "eval_002",
+      "eval_clause": "Either party may terminate this leave and license agreement by giving 30 days written notice.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.8333,
+      "matched_train_index": 1,
+      "matched_train_clause": "Either party may terminate this leave and license agreement by giving 30 days written notice to the other party."
+    },
+    {
+      "eval_id": "eval_003",
+      "eval_clause": "The Lessee shall bear maintenance charges, electricity charges, and municipal dues during the term of tenancy.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.875,
+      "matched_train_index": 2,
+      "matched_train_clause": "The Lessee shall bear all maintenance charges, electricity charges, water charges, and municipal dues during the term of tenancy."
+    },
+    {
+      "eval_id": "eval_004",
+      "eval_clause": "The Lessor may forfeit part of the security deposit towards unpaid rent, damages, or other liabilities at vacating.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.8095,
+      "matched_train_index": 3,
+      "matched_train_clause": "The Lessor may forfeit part or whole of the security deposit towards unpaid rent, damages to the property, or other liabilities at the time of vacating."
+    },
+    {
+      "eval_id": "eval_005",
+      "eval_clause": "The Tenant shall not sublet, assign, or part with possession of the premises without prior written consent of the Landlord.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.8947,
+      "matched_train_index": 4,
+      "matched_train_clause": "The Tenant shall not sublet, assign, or part with possession of the premises or any part thereof without the prior written consent of the Landlord."
+    },
+    {
+      "eval_id": "eval_006",
+      "eval_clause": "Police verification of the Licensee shall be completed by the Licensor and parties shall cooperate for documentation.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.7895,
+      "matched_train_index": 5,
+      "matched_train_clause": "Police verification of the Licensee shall be completed by the Licensor within 30 days and both parties shall cooperate for documentation."
+    },
+    {
+      "eval_id": "eval_007",
+      "eval_clause": "A lock-in period of eleven months shall apply and early termination may require payment of remaining months' rent.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": true,
+      "max_jaccard_similarity": 0.68,
+      "matched_train_index": 6,
+      "matched_train_clause": "A lock-in period of eleven months shall apply from the date of commencement and early termination during this period may require payment of remaining months rent as compensation."
+    },
+    {
+      "eval_id": "eval_008",
+      "eval_clause": "The agreement shall be registered and applicable stamp duty and registration charges shall be paid as mutually agreed.",
+      "exact_match": false,
+      "near_duplicate_jaccard_0_6": false,
+      "max_jaccard_similarity": 0.44,
+      "matched_train_index": 7,
+      "matched_train_clause": "The agreement shall be registered under the Maharashtra Rent Control Act and applicable stamp duty and registration charges shall be borne equally by both parties."
+    }
+  ]
+}
