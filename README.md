@@ -19,19 +19,18 @@ UnLegalize demonstrates a complete, privacy-first Small Language Model (SLM) eng
 - **Hyperparameters**: Rank = 32, Alpha = 64, Dropout = 0.03, 5 training epochs with a cosine learning rate scheduler to stabilize convergence on small specialized datasets.
 - **Model Storage Footprint**: Generates a 3 Megabyte adapter file (`adapter_model.safetensors`), allowing instant deployment without exceeding file size limits.
 
-### 3. Post-Training Evaluation & Accuracy Comparison
-- **Loss Reduction**: Training loss dropped from an initial **4.27** to a final **1.21** across 5 epochs.
-- **Base vs. Fine-Tuned Accuracy Metrics**:
-  - **Base Model (Gemma-3-270M Base)**: Frequently copied raw legalese verbatim, hallucinated arbitrary rupee amounts not present in source text, and failed to consistently replace legal actors (e.g. leaving 'Lessee' and 'Lessor' intact).
-  - **Fine-Tuned Model (Gemma-3-270M + LoRA)**: Consistently converts legal roles into tenant and landlord terminology, retains numerical accuracy, and outputs concise 1 to 2 sentence plain-English summaries.
+### 3. Post-Training Evaluation & Held-Out Benchmark
+- **Loss Reduction**: Training loss dropped from an initial **4.27** to a final **1.21** across 5 epochs on `186` SFT rows (`backend/data/training/train_sft.jsonl`, no train/val/test split).
+- **Held-Out Evaluation (`n=30` unseen clauses vs. `n=30` training sample, `seed=42`, greedy decoding)**:
+  - Using the aligned training prompt and abbreviation-safe post-processing (`train_prompt + new_postproc`, see [EVALUATION.md](EVALUATION.md)), the **LoRA adapter (Config B)** improves **Legal Role Mapping Accuracy** over the base model (**80.0%** vs **73.3%** held-out; **80.0%** vs **53.3%** training) and **Legalese Translation Rate** (**93.3%** held-out; **90.0%** vs **83.3%** training).
+  - However, LoRA still introduces **13 ungrounded numbers across 10/30 held-out clauses** (vs 4 across 4/30 for Base). Enabling the **Anti-Hallucination Shield (Config C)** reduces ungrounded numbers to **0** on both held-out and training clauses.
+  - Full 2×2 prompt/post-processing ablation, leakage audit (`7/8` near-duplicates in the original 8-clause comparison), and failure cases are documented in [EVALUATION.md](EVALUATION.md) and reproducible via `python benchmark/run_heldout_eval.py`.
 
-| Evaluation Metric | Base Model (Pre-Training) | Fine-Tuned Model (Post-Training) |
-| :--- | :--- | :--- |
-| **Legal Role Mapping Accuracy** | 35% | 98% |
-| **Legalese Translation Rate** | 42% | 95% |
-| **Numerical Fact Grounding** | 60% | 99% |
-| **Model Loss** | 4.27 | 1.21 |
-| **Memory Consumption** | ~1.8 GB RAM | ~1.8 GB RAM |
+| Configuration (`train_prompt + new_postproc`) | Held-Out Role Acc | Train Role Acc | Held-Out Legalese Trans | Train Legalese Trans | Held-Out Ungrounded # | Train Ungrounded # |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Config A: Base (`gemma-3-270m-it`)** | 73.3% | 53.3% | 93.3% | 83.3% | 4 (4 clauses) | 1 (1 clause) |
+| **Config B: Base + LoRA (`r=32, alpha=64`)** | **80.0%** | **80.0%** | **93.3%** | **90.0%** | 13 (10 clauses) | 3 (3 clauses) |
+| **Config C: LoRA + Anti-Hallucination Shield** | **80.0%** | **80.0%** | **93.3%** | **90.0%** | **0** (0 clauses) | **0** (0 clauses) |
 
 ---
 
