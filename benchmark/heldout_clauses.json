@@ -1,0 +1,413 @@
+[
+  {
+    "id": "held_001",
+    "category": "rent_and_deposit",
+    "source": "Model Tenancy Act 2021 (India) - Second Schedule / Standard Residential Lease Template",
+    "clause_text": "The Tenant shall remit the monthly rent of Rs. 28,000 via NEFT or UPI to the Landlord bank account on or before the 7th day of each English calendar month.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "Tenant must pay Rs. 28,000 monthly rent via NEFT or UPI by the 7th of each month."
+    },
+    "key_numbers": [
+      "28,000",
+      "7"
+    ],
+    "max_train_jaccard": 0.2857
+  },
+  {
+    "id": "held_002",
+    "category": "rent_and_deposit",
+    "source": "Maharashtra Leave and Licence Agreement Template (IGR Maharashtra)",
+    "clause_text": "The Licensee has deposited an interest-free refundable security amount of Rs. 1,50,000 with the Licensor, which shall be returned within 15 days of handing over vacant keys.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "Landlord must refund the Rs. 1,50,000 interest-free deposit within 15 days after the tenant returns the keys."
+    },
+    "key_numbers": [
+      "1,50,000",
+      "15"
+    ],
+    "max_train_jaccard": 0.2143
+  },
+  {
+    "id": "held_003",
+    "category": "rent_and_deposit",
+    "source": "LegalDesk India Residential Rental Agreement Template",
+    "clause_text": "In no circumstance shall the Tenant adjust or set off the monthly rent against the security deposit held by the Landlord during the subsistence of the tenancy.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "Tenant cannot use or deduct the security deposit to pay monthly rent while living in the property."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.2188
+  },
+  {
+    "id": "held_004",
+    "category": "rent_and_deposit",
+    "source": "IndiaFilings House Rent Agreement Format",
+    "clause_text": "The Licensor acknowledges receipt of Rs. 50,000 as advance token deposit, and the balance Rs. 1,00,000 shall be paid prior to possession on 1st April 2026.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "Landlord received Rs. 50,000 token deposit and tenant must pay the remaining Rs. 1,00,000 before moving in on 1st April 2026."
+    },
+    "key_numbers": [
+      "50,000",
+      "1,00,000",
+      "1",
+      "2026"
+    ],
+    "max_train_jaccard": 0.225
+  },
+  {
+    "id": "held_005",
+    "category": "lockin_and_notice",
+    "source": "NoBroker Standard Leave and License Agreement Template",
+    "clause_text": "Both parties agree to a mandatory lock-in period of 6 months from the commencement date, during which neither the Licensor nor the Licensee may revoke the licence.",
+    "expected_roles": {
+      "primary_actor": "both",
+      "summary": "Neither you nor your landlord can cancel the agreement during the first 6 months."
+    },
+    "key_numbers": [
+      "6"
+    ],
+    "max_train_jaccard": 0.3158
+  },
+  {
+    "id": "held_006",
+    "category": "lockin_and_notice",
+    "source": "Vakilsearch Commercial & Residential Lease Template",
+    "clause_text": "Should the Lessee vacate the demised premises before completion of the 9-month lock-in period, the Lessee shall compensate the Lessor with rent for the unexpired lock-in duration.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "If you leave before the 9-month lock-in ends, you must pay your landlord rent for the remaining months."
+    },
+    "key_numbers": [
+      "9"
+    ],
+    "max_train_jaccard": 0.2759
+  },
+  {
+    "id": "held_007",
+    "category": "lockin_and_notice",
+    "source": "Housing.com Rental Agreement Format (Bengaluru)",
+    "clause_text": "Post the lock-in period, the Tenant may quit the flat by serving 2 months prior written intimation to the Landlord via email or registered post.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "After the lock-in period, you can leave by giving your landlord 2 months written notice by email or registered post."
+    },
+    "key_numbers": [
+      "2"
+    ],
+    "max_train_jaccard": 0.2059
+  },
+  {
+    "id": "held_008",
+    "category": "lockin_and_notice",
+    "source": "Model Tenancy Act 2021 (India) - Section 21 Notice Template",
+    "clause_text": "If the Tenant fails to vacate upon expiry of the 11-month term without written renewal, the Tenant shall be liable to pay double the monthly rent as holding-over charges.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "If you stay past the 11-month term without renewing in writing, you must pay double the monthly rent."
+    },
+    "key_numbers": [
+      "11"
+    ],
+    "max_train_jaccard": 0.2143
+  },
+  {
+    "id": "held_009",
+    "category": "maintenance_and_repairs",
+    "source": "Maharashtra Leave and Licence Agreement Template (IGR Maharashtra)",
+    "clause_text": "Day-to-day plumbing, electrical fuse replacements, and tap leakages costing below Rs. 2,500 per incident shall be attended to by the Licensee at their own expense.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "You must pay for minor daily repairs like plumbing or electrical fuses under Rs. 2,500 per issue."
+    },
+    "key_numbers": [
+      "2,500"
+    ],
+    "max_train_jaccard": 0.2
+  },
+  {
+    "id": "held_010",
+    "category": "maintenance_and_repairs",
+    "source": "LegalDesk India Residential Rental Agreement Template",
+    "clause_text": "Structural defects including roof seepage, external wall cracks, and underground pipeline bursts shall be rectified promptly by the Lessor at the Lessor sole cost.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "Your landlord must fix major structural issues like roof leaks, wall cracks, and underground pipe bursts at their own cost."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.1515
+  },
+  {
+    "id": "held_011",
+    "category": "maintenance_and_repairs",
+    "source": "NoBroker Standard Leave and License Agreement Template",
+    "clause_text": "At the time of vacating, one month rent or actual painting charges up to Rs. 15,000 shall be deducted from the security deposit for restoring the interior walls.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "When you leave, your landlord can deduct one month rent or up to Rs. 15,000 from your deposit for repainting the walls."
+    },
+    "key_numbers": [
+      "15,000"
+    ],
+    "max_train_jaccard": 0.2632
+  },
+  {
+    "id": "held_012",
+    "category": "maintenance_and_repairs",
+    "source": "Housing.com Rental Agreement Format (Delhi NCR)",
+    "clause_text": "Monthly Resident Welfare Association maintenance charges of Rs. 3,500 shall be paid directly by the Tenant to the society office by the 10th of every month.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "You must pay the Rs. 3,500 monthly society maintenance fee directly to the RWA by the 10th of each month."
+    },
+    "key_numbers": [
+      "3,500",
+      "10"
+    ],
+    "max_train_jaccard": 0.2121
+  },
+  {
+    "id": "held_013",
+    "category": "termination",
+    "source": "IndiaFilings House Rent Agreement Format",
+    "clause_text": "The Lessor reserves the right to terminate this lease forthwith if rent remains unpaid for 2 consecutive months despite a 15-day written demand notice.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "Your landlord can end the lease immediately if you miss rent for 2 months in a row after a 15-day written warning."
+    },
+    "key_numbers": [
+      "2",
+      "15"
+    ],
+    "max_train_jaccard": 0.2727
+  },
+  {
+    "id": "held_014",
+    "category": "termination",
+    "source": "Vakilsearch Commercial & Residential Lease Template",
+    "clause_text": "Either party may cancel this agreement without assigning any reason by delivering 45 days advance written notice after the initial lock-in expires.",
+    "expected_roles": {
+      "primary_actor": "both",
+      "summary": "Either you or your landlord can end the agreement without giving a reason by giving 45 days written notice after the lock-in."
+    },
+    "key_numbers": [
+      "45"
+    ],
+    "max_train_jaccard": 0.3226
+  },
+  {
+    "id": "held_015",
+    "category": "termination",
+    "source": "Model Tenancy Act 2021 (India) - Force Majeure Clause",
+    "clause_text": "If the rented flat becomes uninhabitable due to earthquake, flood, or fire not caused by the Tenant, the Tenant may terminate the tenancy immediately without penalty.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "If a disaster like a flood or fire makes the home unlivable through no fault of yours, you can end the agreement immediately without penalty."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.1714
+  },
+  {
+    "id": "held_016",
+    "category": "termination",
+    "source": "LegalDesk India Residential Rental Agreement Template",
+    "clause_text": "Upon termination, the Landlord shall inspect the flat in the Tenant presence and refund the net deposit on the same day as key handover.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "When the agreement ends, your landlord must inspect the flat with you and return your remaining deposit on the day you hand over the keys."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.2162
+  },
+  {
+    "id": "held_017",
+    "category": "subletting",
+    "source": "Model Tenancy Act 2021 (India) - Section 7 Subletting",
+    "clause_text": "The Lessee shall not transfer, sub-lease, or create any third-party occupancy rights in the scheduled property without express written authorization from the Lessor.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "You cannot sublet or let anyone else occupy the property without your landlord written permission."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.3
+  },
+  {
+    "id": "held_018",
+    "category": "subletting",
+    "source": "NoBroker Standard Leave and License Agreement Template",
+    "clause_text": "The Licensee is prohibited from running a paying guest accommodation, Airbnb, or commercial homestay inside the licensed flat.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "You cannot use the flat as a paying guest accommodation, Airbnb, or commercial homestay."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.1364
+  },
+  {
+    "id": "held_019",
+    "category": "subletting",
+    "source": "Maharashtra Leave and Licence Agreement Template (IGR Maharashtra)",
+    "clause_text": "Only the Licensee and their immediate family members listed in Annexure A may reside in the flat; guests staying beyond 14 days require prior intimation to the Licensor.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "Only you and your listed family members can live in the flat, and you must inform your landlord if a guest stays longer than 14 days."
+    },
+    "key_numbers": [
+      "14"
+    ],
+    "max_train_jaccard": 0.1364
+  },
+  {
+    "id": "held_020",
+    "category": "penalties_and_escalation",
+    "source": "Housing.com Rental Agreement Format (Mumbai)",
+    "clause_text": "Any cheque issued by the Tenant that is dishonoured by the bank shall attract a bounce charge of Rs. 750 per instance in addition to statutory remedies.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "If your rent cheque bounces, you must pay a Rs. 750 penalty each time in addition to legal consequences."
+    },
+    "key_numbers": [
+      "750"
+    ],
+    "max_train_jaccard": 0.1892
+  },
+  {
+    "id": "held_021",
+    "category": "penalties_and_escalation",
+    "source": "IndiaFilings House Rent Agreement Format",
+    "clause_text": "Should the parties mutually renew this lease after 11 months, the monthly rent shall stand enhanced by 8 percent over the prevailing rent.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "If both sides renew the lease after 11 months, your monthly rent will increase by 8 percent."
+    },
+    "key_numbers": [
+      "11",
+      "8"
+    ],
+    "max_train_jaccard": 0.1667
+  },
+  {
+    "id": "held_022",
+    "category": "penalties_and_escalation",
+    "source": "LegalDesk India Residential Rental Agreement Template",
+    "clause_text": "Delayed refund of the security deposit by the Landlord beyond 30 days of vacating shall carry simple interest at 12 percent per annum.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "If your landlord delays returning your deposit beyond 30 days after you leave, they must pay you 12 percent annual interest."
+    },
+    "key_numbers": [
+      "30",
+      "12"
+    ],
+    "max_train_jaccard": 0.2667
+  },
+  {
+    "id": "held_023",
+    "category": "penalties_and_escalation",
+    "source": "Vakilsearch Commercial & Residential Lease Template",
+    "clause_text": "Late payment of monthly rent after the 10th day shall incur a flat late fee of Rs. 200 for every day of default until realization.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "If you pay rent after the 10th of the month, you will be charged a Rs. 200 late fee per day until you pay."
+    },
+    "key_numbers": [
+      "10",
+      "200"
+    ],
+    "max_train_jaccard": 0.1951
+  },
+  {
+    "id": "held_024",
+    "category": "utilities",
+    "source": "NoBroker Standard Leave and License Agreement Template",
+    "clause_text": "Charges for piped cooking gas, broadband internet, and DTH television shall be subscribed and settled independently by the Licensee.",
+    "expected_roles": {
+      "primary_actor": "tenant",
+      "summary": "You must set up and pay for your own piped gas, internet, and TV connections."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.2333
+  },
+  {
+    "id": "held_025",
+    "category": "utilities",
+    "source": "Maharashtra Leave and Licence Agreement Template (IGR Maharashtra)",
+    "clause_text": "The Licensor confirms that all electricity and water bills prior to 1st March 2026 have been cleared in full, and the Tenant shall pay metered usage thereafter.",
+    "expected_roles": {
+      "primary_actor": "both",
+      "summary": "Your landlord must clear all utility bills before 1st March 2026, and you must pay for electricity and water used after that date."
+    },
+    "key_numbers": [
+      "1",
+      "2026"
+    ],
+    "max_train_jaccard": 0.2051
+  },
+  {
+    "id": "held_026",
+    "category": "utilities",
+    "source": "Housing.com Rental Agreement Format (Pune)",
+    "clause_text": "Property tax and building sinking fund levies imposed by the municipal corporation shall remain the sole obligation of the Lessor.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "Your landlord must pay all municipal property taxes and building sinking fund charges."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.1724
+  },
+  {
+    "id": "held_027",
+    "category": "eviction",
+    "source": "Model Tenancy Act 2021 (India) - Section 21 Eviction Grounds",
+    "clause_text": "The Landlord may apply to the Rent Authority for eviction if the Tenant causes willful damage to the building or creates a persistent nuisance to neighbours.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "Your landlord can ask the Rent Authority to evict you if you intentionally damage the building or repeatedly disturb neighbours."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.1892
+  },
+  {
+    "id": "held_028",
+    "category": "eviction",
+    "source": "LegalDesk India Residential Rental Agreement Template",
+    "clause_text": "The Lessor shall not disconnect essential supplies such as water or electricity or forcibly evict the Lessee without an order from a competent court.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "Your landlord cannot cut off your water or electricity or force you out without a court order."
+    },
+    "key_numbers": [],
+    "max_train_jaccard": 0.2258
+  },
+  {
+    "id": "held_029",
+    "category": "eviction",
+    "source": "IndiaFilings House Rent Agreement Format",
+    "clause_text": "If the Tenant refuses to vacate after lawful termination, the Landlord shall be entitled to initiate summary eviction proceedings and recover Rs. 1,500 per day as mesne profits.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "If you refuse to leave after the lease lawfully ends, your landlord can file for eviction and claim Rs. 1,500 per day."
+    },
+    "key_numbers": [
+      "1,500"
+    ],
+    "max_train_jaccard": 0.2105
+  },
+  {
+    "id": "held_030",
+    "category": "eviction",
+    "source": "Maharashtra Leave and Licence Agreement Template (IGR Maharashtra)",
+    "clause_text": "Under Section 24 of the Maharashtra Rent Control Act, failure by the Licensee to vacate on expiry entitles the Licensor to recover possession through the Competent Authority.",
+    "expected_roles": {
+      "primary_actor": "landlord",
+      "summary": "If you do not leave when the agreement expires, your landlord can get the property back through the Competent Authority under Maharashtra law."
+    },
+    "key_numbers": [
+      "24"
+    ],
+    "max_train_jaccard": 0.1892
+  }
+]
