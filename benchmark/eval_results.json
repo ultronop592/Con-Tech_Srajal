@@ -1,0 +1,1996 @@
+{
+  "heldout": {
+    "split": "heldout",
+    "summary": {
+      "A": {
+        "count": 30,
+        "role_mapping_acc": 80.0,
+        "legalese_translation_rate": 90.0,
+        "total_ungrounded_numbers": 5,
+        "clauses_with_ungrounded_numbers": 4,
+        "avg_latency_ms": 1158.9
+      },
+      "B": {
+        "count": 30,
+        "role_mapping_acc": 46.7,
+        "legalese_translation_rate": 80.0,
+        "total_ungrounded_numbers": 5,
+        "clauses_with_ungrounded_numbers": 3,
+        "avg_latency_ms": 1574.8
+      },
+      "C": {
+        "count": 30,
+        "role_mapping_acc": 46.7,
+        "legalese_translation_rate": 80.0,
+        "total_ungrounded_numbers": 0,
+        "clauses_with_ungrounded_numbers": 0,
+        "avg_latency_ms": 1574.9
+      }
+    },
+    "records": {
+      "A": [
+        {
+          "id": "held_001",
+          "clause_text": "The Tenant shall remit the monthly rent of Rs. 28,000 via NEFT or UPI to the Landlord bank account on or before the 7th day of each English calendar month.",
+          "output": "The tenant is responsible for paying the monthly rent.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 867.45
+        },
+        {
+          "id": "held_002",
+          "clause_text": "The Licensee has deposited an interest-free refundable security amount of Rs. 1,50,000 with the Licensor, which shall be returned within 15 days of handing over vacant keys.",
+          "output": "The tenant is responsible for depositing the interest-free security amount of ₹1,5,00,0०0 with the landlord within 12 months of handing over their vacant keys.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 2,
+          "risk_label": null,
+          "latency_ms": 2166.75
+        },
+        {
+          "id": "held_003",
+          "clause_text": "In no circumstance shall the Tenant adjust or set off the monthly rent against the security deposit held by the Landlord during the subsistence of the tenancy.",
+          "output": "The Tenant must pay the Security Deposit before the lease ends.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 743.39
+        },
+        {
+          "id": "held_004",
+          "clause_text": "The Licensor acknowledges receipt of Rs. 50,000 as advance token deposit, and the balance Rs. 1,00,000 shall be paid prior to possession on 1st April 2026.",
+          "output": "The Licensing Company will pay the tenant the agreed-upon amount before possession begins.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1101.45
+        },
+        {
+          "id": "held_005",
+          "clause_text": "Both parties agree to a mandatory lock-in period of 6 months from the commencement date, during which neither the Licensor nor the Licensee may revoke the licence.",
+          "output": "The agreement specifies a 6-month lock-in requirement between the landlord and the tenant.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1120.53
+        },
+        {
+          "id": "held_006",
+          "clause_text": "Should the Lessee vacate the demised premises before completion of the 9-month lock-in period, the Lessee shall compensate the Lessor with rent for the unexpired lock-in duration.",
+          "output": "The Tenant is responsible for paying rent for the lease term that has expired.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 886.7
+        },
+        {
+          "id": "held_007",
+          "clause_text": "Post the lock-in period, the Tenant may quit the flat by serving 2 months prior written intimation to the Landlord via email or registered post.",
+          "output": "The tenant can quit the property if they are served with an official notice of lock-in.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1082.96
+        },
+        {
+          "id": "held_008",
+          "clause_text": "If the Tenant fails to vacate upon expiry of the 11-month term without written renewal, the Tenant shall be liable to pay double the monthly rent as holding-over charges.",
+          "output": "The Tenant is responsible for paying double the monthly rental amount if they fail to vacate the property within 11 months.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1335.12
+        },
+        {
+          "id": "held_009",
+          "clause_text": "Day-to-day plumbing, electrical fuse replacements, and tap leakages costing below Rs. 2,500 per incident shall be attended to by the Licensee at their own expense.",
+          "output": "The tenant is responsible for paying for all plumbing, electrical, and tap repairs.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 946.58
+        },
+        {
+          "id": "held_010",
+          "clause_text": "Structural defects including roof seepage, external wall cracks, and underground pipeline bursts shall be rectified promptly by the Lessor at the Lessor sole cost.",
+          "output": "The landlord shall repair structural defects such as roof seepage, exterior wall cracks, or underground pipelines to ensure the property is safe and habitable.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1479.43
+        },
+        {
+          "id": "held_011",
+          "clause_text": "At the time of vacating, one month rent or actual painting charges up to Rs. 15,000 shall be deducted from the security deposit for restoring the interior walls.",
+          "output": "The tenant is responsible for paying the amount due at the time of vacancy.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 900.58
+        },
+        {
+          "id": "held_012",
+          "clause_text": "Monthly Resident Welfare Association maintenance charges of Rs. 3,500 shall be paid directly by the Tenant to the society office by the 10th of every month.",
+          "output": "The Tenant is responsible for paying monthly rent to the association office by the end of each month.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1103.57
+        },
+        {
+          "id": "held_013",
+          "clause_text": "The Lessor reserves the right to terminate this lease forthwith if rent remains unpaid for 2 consecutive months despite a 15-day written demand notice.",
+          "output": "The Tenant has the right to vacate the home within 30 days of the date specified on the lease agreement.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 1348.98
+        },
+        {
+          "id": "held_014",
+          "clause_text": "Either party may cancel this agreement without assigning any reason by delivering 45 days advance written notice after the initial lock-in expires.",
+          "output": "The tenant can cancel the lease before the agreed-upon four-month advance notice is given.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1103.42
+        },
+        {
+          "id": "held_015",
+          "clause_text": "If the rented flat becomes uninhabitable due to earthquake, flood, or fire not caused by the Tenant, the Tenant may terminate the tenancy immediately without penalty.",
+          "output": "The tenant can terminate their lease agreement if the property is uninhabitable due weather, flooding, or fire.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1210.45
+        },
+        {
+          "id": "held_016",
+          "clause_text": "Upon termination, the Landlord shall inspect the flat in the Tenant presence and refund the net deposit on the same day as key handover.",
+          "output": "The Landlord will inspect the property before leaving to collect the net deposit.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 942.57
+        },
+        {
+          "id": "held_017",
+          "clause_text": "The Lessee shall not transfer, sub-lease, or create any third-party occupancy rights in the scheduled property without express written authorization from the Lessor.",
+          "output": "The tenant must not transfer, sublet, or create third-party bookings without explicit permission from the landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1235.45
+        },
+        {
+          "id": "held_018",
+          "clause_text": "The Licensee is prohibited from running a paying guest accommodation, Airbnb, or commercial homestay inside the licensed flat.",
+          "output": "The tenant cannot rent out their property to guests who are not residents of the registered home.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1077.75
+        },
+        {
+          "id": "held_019",
+          "clause_text": "Only the Licensee and their immediate family members listed in Annexure A may reside in the flat; guests staying beyond 14 days require prior intimation to the Licensor.",
+          "output": "The tenant must notify the landlord of their intention to rent the property.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 920.25
+        },
+        {
+          "id": "held_020",
+          "clause_text": "Any cheque issued by the Tenant that is dishonoured by the bank shall attract a bounce charge of Rs. 750 per instance in addition to statutory remedies.",
+          "output": "The tenant must pay a fee of Rs.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1089.19
+        },
+        {
+          "id": "held_021",
+          "clause_text": "Should the parties mutually renew this lease after 11 months, the monthly rent shall stand enhanced by 8 percent over the prevailing rent.",
+          "output": "The parties should agree to renew the lease after 30 days.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 923.61
+        },
+        {
+          "id": "held_022",
+          "clause_text": "Delayed refund of the security deposit by the Landlord beyond 30 days of vacating shall carry simple interest at 12 percent per annum.",
+          "output": "The Landlord will pay simple interest on the security deposit after 30 full days of vacancy.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1178.54
+        },
+        {
+          "id": "held_023",
+          "clause_text": "Late payment of monthly rent after the 10th day shall incur a flat late fee of Rs. 200 for every day of default until realization.",
+          "output": "The tenant must pay the full amount due each month, with a flat late payment fee of Rs 20 per day.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 1408.18
+        },
+        {
+          "id": "held_024",
+          "clause_text": "Charges for piped cooking gas, broadband internet, and DTH television shall be subscribed and settled independently by the Licensee.",
+          "output": "The tenant is responsible for paying the charges for piped cooking gases, broadband internet and DTH televisions.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1175.56
+        },
+        {
+          "id": "held_025",
+          "clause_text": "The Licensor confirms that all electricity and water bills prior to 1st March 2026 have been cleared in full, and the Tenant shall pay metered usage thereafter.",
+          "output": "The Licensing Company confirms that all electrical and water bills are cleared before 1st of March 26th.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1455.34
+        },
+        {
+          "id": "held_026",
+          "clause_text": "Property tax and building sinking fund levies imposed by the municipal corporation shall remain the sole obligation of the Lessor.",
+          "output": "The landlord is responsible for paying property taxes and building sinking funds.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 817.14
+        },
+        {
+          "id": "held_027",
+          "clause_text": "The Landlord may apply to the Rent Authority for eviction if the Tenant causes willful damage to the building or creates a persistent nuisance to neighbours.",
+          "output": "The Rental Authority can request an eviction if the tenant causes willful damage or creates a persistently annoying situation.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1191.23
+        },
+        {
+          "id": "held_028",
+          "clause_text": "The Lessor shall not disconnect essential supplies such as water or electricity or forcibly evict the Lessee without an order from a competent court.",
+          "output": "The landlord shall not disconnect necessary supplies like water or electricity unless specifically authorized by a competent court before eviction.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1265.86
+        },
+        {
+          "id": "held_029",
+          "clause_text": "If the Tenant refuses to vacate after lawful termination, the Landlord shall be entitled to initiate summary eviction proceedings and recover Rs. 1,500 per day as mesne profits.",
+          "output": "The Landlord is responsible for initiating summary eviction proceedings if the Tenant fails to vacate within specified timeframes.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1312.21
+        },
+        {
+          "id": "held_030",
+          "clause_text": "Under Section 24 of the Maharashtra Rent Control Act, failure by the Licensee to vacate on expiry entitles the Licensor to recover possession through the Competent Authority.",
+          "output": "The Licensing Agent is entitled to recover possession of property if they fail to vacate the home within the specified timeframe.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1377.7
+        }
+      ],
+      "B": [
+        {
+          "id": "held_001",
+          "clause_text": "The Tenant shall remit the monthly rent of Rs. 28,000 via NEFT or UPI to the Landlord bank account on or before the 7th day of each English calendar month.",
+          "output": "The Tenant must remit the monthly Rent of Rs.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2228.34
+        },
+        {
+          "id": "held_002",
+          "clause_text": "The Licensee has deposited an interest-free refundable security amount of Rs. 1,50,000 with the Licensor, which shall be returned within 15 days of handing over vacant keys.",
+          "output": "The Tenante has deposited an Interest-Free Security Amount of Rs.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2521.93
+        },
+        {
+          "id": "held_003",
+          "clause_text": "In no circumstance shall the Tenant adjust or set off the monthly rent against the security deposit held by the Landlord during the subsistence of the tenancy.",
+          "output": "In no circumstances shall the Tenant change or set off any amount of money into the account on the lease agreement without prior notice from the Landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1721.51
+        },
+        {
+          "id": "held_004",
+          "clause_text": "The Licensor acknowledges receipt of Rs. 50,000 as advance token deposit, and the balance Rs. 1,00,000 shall be paid prior to possession on 1st April 2026.",
+          "output": "The Licence Holder acknowledges receipt of ₹50,800 as Advance Token Deposit, and the Balance ₹1,09,807 will be Paid before April 1st, 2036.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 3,
+          "risk_label": null,
+          "latency_ms": 2580.71
+        },
+        {
+          "id": "held_005",
+          "clause_text": "Both parties agree to a mandatory lock-in period of 6 months from the commencement date, during which neither the Licensor nor the Licensee may revoke the licence.",
+          "output": "Both parties must agree to a compulsory lock-in term of 6 Months from the commencement Date, during which Neither the Licenceee nor the Tenantr can revoke the license.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2063.37
+        },
+        {
+          "id": "held_006",
+          "clause_text": "Should the Lessee vacate the demised premises before completion of the 9-month lock-in period, the Lessee shall compensate the Lessor with rent for the unexpired lock-in duration.",
+          "output": "If the Tenant does not vacate the demended home before completion, the Tenant must pay rent for the expired lock-in term.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1599.66
+        },
+        {
+          "id": "held_007",
+          "clause_text": "Post the lock-in period, the Tenant may quit the flat by serving 2 months prior written intimation to the Landlord via email or registered post.",
+          "output": "The Tenant can leave the property by sending an official letter with a valid lease agreement.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1070.75
+        },
+        {
+          "id": "held_008",
+          "clause_text": "If the Tenant fails to vacate upon expiry of the 11-month term without written renewal, the Tenant shall be liable to pay double the monthly rent as holding-over charges.",
+          "output": "If the Rent is not paid on time, then the Tenant will have to pay double rent as holding over charges.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1419.68
+        },
+        {
+          "id": "held_009",
+          "clause_text": "Day-to-day plumbing, electrical fuse replacements, and tap leakages costing below Rs. 2,500 per incident shall be attended to by the Licensee at their own expense.",
+          "output": "Day-To-Day Plumbing, Electrical Fuse Replacements, and Tap Leakages Cost Below Rs.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2457.85
+        },
+        {
+          "id": "held_010",
+          "clause_text": "Structural defects including roof seepage, external wall cracks, and underground pipeline bursts shall be rectified promptly by the Lessor at the Lessor sole cost.",
+          "output": "Structural defects include roof seepage, exterior wall cracks, or underground pipeline breaches must be repaired immediately by the Landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1351.65
+        },
+        {
+          "id": "held_011",
+          "clause_text": "At the time of vacating, one month rent or actual painting charges up to Rs. 15,000 shall be deducted from the security deposit for restoring the interior walls.",
+          "output": "At the same time, one month rental charge must be added to the security deposit.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1112.51
+        },
+        {
+          "id": "held_012",
+          "clause_text": "Monthly Resident Welfare Association maintenance charges of Rs. 3,500 shall be paid directly by the Tenant to the society office by the 10th of every month.",
+          "output": "Monthly Resident Assistance Scheme Maintenance Charges of Rs.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2188.81
+        },
+        {
+          "id": "held_013",
+          "clause_text": "The Lessor reserves the right to terminate this lease forthwith if rent remains unpaid for 2 consecutive months despite a 15-day written demand notice.",
+          "output": "The Tenant reserves the right from then forth to vacate the home without penalty.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 994.75
+        },
+        {
+          "id": "held_014",
+          "clause_text": "Either party may cancel this agreement without assigning any reason by delivering 45 days advance written notice after the initial lock-in expires.",
+          "output": "Either party can cancel this agreement no later than 45days before the initial lock out ends.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1278.44
+        },
+        {
+          "id": "held_015",
+          "clause_text": "If the rented flat becomes uninhabitable due to earthquake, flood, or fire not caused by the Tenant, the Tenant may terminate the tenancy immediately without penalty.",
+          "output": "If the leased flat becomes uninhabitably due to earthquake or flood not caused by Tenant, theTenant may terminate the tenancies immediately without penalty.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1734.76
+        },
+        {
+          "id": "held_016",
+          "clause_text": "Upon termination, the Landlord shall inspect the flat in the Tenant presence and refund the net deposit on the same day as key handover.",
+          "output": "On termination, the Property Manager will inspect the flat before leaving to ensure it is safe and clean.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1263.64
+        },
+        {
+          "id": "held_017",
+          "clause_text": "The Lessee shall not transfer, sub-lease, or create any third-party occupancy rights in the scheduled property without express written authorization from the Lessor.",
+          "output": "The Tenant must not transfer, under any circumstances, to another leaseholder without explicit permission from the landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1325.95
+        },
+        {
+          "id": "held_018",
+          "clause_text": "The Licensee is prohibited from running a paying guest accommodation, Airbnb, or commercial homestay inside the licensed flat.",
+          "output": "The Tenante cannot run a paid guest accommodation,Airbnb, or commercial home on the home within the licensed flat without permission.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1537.83
+        },
+        {
+          "id": "held_019",
+          "clause_text": "Only the Licensee and their immediate family members listed in Annexure A may reside in the flat; guests staying beyond 14 days require prior intimation to the Licensor.",
+          "output": "Only the tenant and their immediately family members listed within Annexure A can live in the flat.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1288.65
+        },
+        {
+          "id": "held_020",
+          "clause_text": "Any cheque issued by the Tenant that is dishonoured by the bank shall attract a bounce charge of Rs. 750 per instance in addition to statutory remedies.",
+          "output": "Any cheque sent by the Tenant without receipt of payment will be bounced.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 946.86
+        },
+        {
+          "id": "held_021",
+          "clause_text": "Should the parties mutually renew this lease after 11 months, the monthly rent shall stand enhanced by 8 percent over the prevailing rent.",
+          "output": "Should the party mutually renew this Lease After 11 Months, the monthly Rent Shall Stand Enhanced By 8 Percent Over The Current Rent.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1728.93
+        },
+        {
+          "id": "held_022",
+          "clause_text": "Delayed refund of the security deposit by the Landlord beyond 30 days of vacating shall carry simple interest at 12 percent per annum.",
+          "output": "Late payment of security deposit can result in delayed refund of the deposit over 30days.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1246.58
+        },
+        {
+          "id": "held_023",
+          "clause_text": "Late payment of monthly rent after the 10th day shall incur a flat late fee of Rs. 200 for every day of default until realization.",
+          "output": "Late payment on rent will result in a flat late fees of Rs.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1562.16
+        },
+        {
+          "id": "held_024",
+          "clause_text": "Charges for piped cooking gas, broadband internet, and DTH television shall be subscribed and settled independently by the Licensee.",
+          "output": "Your charges for piped cooking fuel, broadband internet and DTH TV will be paid separately to your licenseholder.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1497.33
+        },
+        {
+          "id": "held_025",
+          "clause_text": "The Licensor confirms that all electricity and water bills prior to 1st March 2026 have been cleared in full, and the Tenant shall pay metered usage thereafter.",
+          "output": "The Licenceholder confirms that all electrical and water bills before 1st April 2030 have been cleared.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 1566.91
+        },
+        {
+          "id": "held_026",
+          "clause_text": "Property tax and building sinking fund levies imposed by the municipal corporation shall remain the sole obligation of the Lessor.",
+          "output": "Property tax on property is the only responsibility of the landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 835.55
+        },
+        {
+          "id": "held_027",
+          "clause_text": "The Landlord may apply to the Rent Authority for eviction if the Tenant causes willful damage to the building or creates a persistent nuisance to neighbours.",
+          "output": "The Landlords can use this notice to force the Tenant to vacate the home without further action.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1231.51
+        },
+        {
+          "id": "held_028",
+          "clause_text": "The Lessor shall not disconnect essential supplies such as water or electricity or forcibly evict the Lessee without an order from a competent court.",
+          "output": "The Landlord may not disconnect essential supply lines if it is necessary to prevent unauthorized removal of equipment.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1241.55
+        },
+        {
+          "id": "held_029",
+          "clause_text": "If the Tenant refuses to vacate after lawful termination, the Landlord shall be entitled to initiate summary eviction proceedings and recover Rs. 1,500 per day as mesne profits.",
+          "output": "If the Landlord refuses to vacate by August 31st, then the Landlord can initiate summary eviction procedures and recover Rs 1,800 per month as mesne profit.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 2399.45
+        },
+        {
+          "id": "held_030",
+          "clause_text": "Under Section 24 of the Maharashtra Rent Control Act, failure by the Licensee to vacate on expiry entitles the Licensor to recover possession through the Competent Authority.",
+          "output": "The Licenceee can then claim the property if they fail to vacate within six months.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1245.77
+        }
+      ],
+      "C": [
+        {
+          "id": "held_001",
+          "clause_text": "The Tenant shall remit the monthly rent of Rs. 28,000 via NEFT or UPI to the Landlord bank account on or before the 7th day of each English calendar month.",
+          "output": "The Tenant must remit the monthly Rent of Rs.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2228.47
+        },
+        {
+          "id": "held_002",
+          "clause_text": "The Licensee has deposited an interest-free refundable security amount of Rs. 1,50,000 with the Licensor, which shall be returned within 15 days of handing over vacant keys.",
+          "output": "The Tenante has deposited an Interest-Free Security Amount of Rs.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2521.96
+        },
+        {
+          "id": "held_003",
+          "clause_text": "In no circumstance shall the Tenant adjust or set off the monthly rent against the security deposit held by the Landlord during the subsistence of the tenancy.",
+          "output": "In no circumstances shall the Tenant change or set off any amount of money into the account on the lease agreement without prior notice from the Landlord.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1721.52
+        },
+        {
+          "id": "held_004",
+          "clause_text": "The Licensor acknowledges receipt of Rs. 50,000 as advance token deposit, and the balance Rs. 1,00,000 shall be paid prior to possession on 1st April 2026.",
+          "output": "The Licence Holder acknowledges receipt of ₹the specified amount/periodas Advance Token Deposit, and the Balance ₹the specified amount/periodwill be Paid before April 1st, the specified amount/period.",
+          "shield_modified": true,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2583.89
+        },
+        {
+          "id": "held_005",
+          "clause_text": "Both parties agree to a mandatory lock-in period of 6 months from the commencement date, during which neither the Licensor nor the Licensee may revoke the licence.",
+          "output": "Both parties must agree to a compulsory lock-in term of 6 Months from the commencement Date, during which Neither the Licenceee nor the Tenantr can revoke the license.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 2063.51
+        },
+        {
+          "id": "held_006",
+          "clause_text": "Should the Lessee vacate the demised premises before completion of the 9-month lock-in period, the Lessee shall compensate the Lessor with rent for the unexpired lock-in duration.",
+          "output": "If the Tenant does not vacate the demended home before completion, the Tenant must pay rent for the expired lock-in term.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1599.69
+        },
+        {
+          "id": "held_007",
+          "clause_text": "Post the lock-in period, the Tenant may quit the flat by serving 2 months prior written intimation to the Landlord via email or registered post.",
+          "output": "The Tenant can leave the property by sending an official letter with a valid lease agreement.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1070.78
+        },
+        {
+          "id": "held_008",
+          "clause_text": "If the Tenant fails to vacate upon expiry of the 11-month term without written renewal, the Tenant shall be liable to pay double the monthly rent as holding-over charges.",
+          "output": "If the Rent is not paid on time, then the Tenant will have to pay double rent as holding over charges.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1419.7
+        },
+        {
+          "id": "held_009",
+          "clause_text": "Day-to-day plumbing, electrical fuse replacements, and tap leakages costing below Rs. 2,500 per incident shall be attended to by the Licensee at their own expense.",
+          "output": "Day-To-Day Plumbing, Electrical Fuse Replacements, and Tap Leakages Cost Below Rs.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2457.87
+        },
+        {
+          "id": "held_010",
+          "clause_text": "Structural defects including roof seepage, external wall cracks, and underground pipeline bursts shall be rectified promptly by the Lessor at the Lessor sole cost.",
+          "output": "Structural defects include roof seepage, exterior wall cracks, or underground pipeline breaches must be repaired immediately by the Landlord.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1351.66
+        },
+        {
+          "id": "held_011",
+          "clause_text": "At the time of vacating, one month rent or actual painting charges up to Rs. 15,000 shall be deducted from the security deposit for restoring the interior walls.",
+          "output": "At the same time, one month rental charge must be added to the security deposit.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1112.53
+        },
+        {
+          "id": "held_012",
+          "clause_text": "Monthly Resident Welfare Association maintenance charges of Rs. 3,500 shall be paid directly by the Tenant to the society office by the 10th of every month.",
+          "output": "Monthly Resident Assistance Scheme Maintenance Charges of Rs.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2188.83
+        },
+        {
+          "id": "held_013",
+          "clause_text": "The Lessor reserves the right to terminate this lease forthwith if rent remains unpaid for 2 consecutive months despite a 15-day written demand notice.",
+          "output": "The Tenant reserves the right from then forth to vacate the home without penalty.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 994.77
+        },
+        {
+          "id": "held_014",
+          "clause_text": "Either party may cancel this agreement without assigning any reason by delivering 45 days advance written notice after the initial lock-in expires.",
+          "output": "Either party can cancel this agreement no later than 45days before the initial lock out ends.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1278.46
+        },
+        {
+          "id": "held_015",
+          "clause_text": "If the rented flat becomes uninhabitable due to earthquake, flood, or fire not caused by the Tenant, the Tenant may terminate the tenancy immediately without penalty.",
+          "output": "If the leased flat becomes uninhabitably due to earthquake or flood not caused by Tenant, theTenant may terminate the tenancies immediately without penalty.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1734.79
+        },
+        {
+          "id": "held_016",
+          "clause_text": "Upon termination, the Landlord shall inspect the flat in the Tenant presence and refund the net deposit on the same day as key handover.",
+          "output": "On termination, the Property Manager will inspect the flat before leaving to ensure it is safe and clean.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1263.66
+        },
+        {
+          "id": "held_017",
+          "clause_text": "The Lessee shall not transfer, sub-lease, or create any third-party occupancy rights in the scheduled property without express written authorization from the Lessor.",
+          "output": "The Tenant must not transfer, under any circumstances, to another leaseholder without explicit permission from the landlord.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1325.97
+        },
+        {
+          "id": "held_018",
+          "clause_text": "The Licensee is prohibited from running a paying guest accommodation, Airbnb, or commercial homestay inside the licensed flat.",
+          "output": "The Tenante cannot run a paid guest accommodation,Airbnb, or commercial home on the home within the licensed flat without permission.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1537.85
+        },
+        {
+          "id": "held_019",
+          "clause_text": "Only the Licensee and their immediate family members listed in Annexure A may reside in the flat; guests staying beyond 14 days require prior intimation to the Licensor.",
+          "output": "Only the tenant and their immediately family members listed within Annexure A can live in the flat.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1288.68
+        },
+        {
+          "id": "held_020",
+          "clause_text": "Any cheque issued by the Tenant that is dishonoured by the bank shall attract a bounce charge of Rs. 750 per instance in addition to statutory remedies.",
+          "output": "Any cheque sent by the Tenant without receipt of payment will be bounced.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 946.87
+        },
+        {
+          "id": "held_021",
+          "clause_text": "Should the parties mutually renew this lease after 11 months, the monthly rent shall stand enhanced by 8 percent over the prevailing rent.",
+          "output": "Should the party mutually renew this Lease After 11 Months, the monthly Rent Shall Stand Enhanced By 8 Percent Over The Current Rent.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1728.95
+        },
+        {
+          "id": "held_022",
+          "clause_text": "Delayed refund of the security deposit by the Landlord beyond 30 days of vacating shall carry simple interest at 12 percent per annum.",
+          "output": "Late payment of security deposit can result in delayed refund of the deposit over 30days.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1246.6
+        },
+        {
+          "id": "held_023",
+          "clause_text": "Late payment of monthly rent after the 10th day shall incur a flat late fee of Rs. 200 for every day of default until realization.",
+          "output": "Late payment on rent will result in a flat late fees of Rs.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1562.18
+        },
+        {
+          "id": "held_024",
+          "clause_text": "Charges for piped cooking gas, broadband internet, and DTH television shall be subscribed and settled independently by the Licensee.",
+          "output": "Your charges for piped cooking fuel, broadband internet and DTH TV will be paid separately to your licenseholder.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1497.35
+        },
+        {
+          "id": "held_025",
+          "clause_text": "The Licensor confirms that all electricity and water bills prior to 1st March 2026 have been cleared in full, and the Tenant shall pay metered usage thereafter.",
+          "output": "The Licenceholder confirms that all electrical and water bills before 1st Aprilthe specified amount/periodhave been cleared.",
+          "shield_modified": true,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1567.37
+        },
+        {
+          "id": "held_026",
+          "clause_text": "Property tax and building sinking fund levies imposed by the municipal corporation shall remain the sole obligation of the Lessor.",
+          "output": "Property tax on property is the only responsibility of the landlord.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 835.57
+        },
+        {
+          "id": "held_027",
+          "clause_text": "The Landlord may apply to the Rent Authority for eviction if the Tenant causes willful damage to the building or creates a persistent nuisance to neighbours.",
+          "output": "The Landlords can use this notice to force the Tenant to vacate the home without further action.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 20,
+          "latency_ms": 1231.54
+        },
+        {
+          "id": "held_028",
+          "clause_text": "The Lessor shall not disconnect essential supplies such as water or electricity or forcibly evict the Lessee without an order from a competent court.",
+          "output": "The Landlord may not disconnect essential supply lines if it is necessary to prevent unauthorized removal of equipment.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1241.57
+        },
+        {
+          "id": "held_029",
+          "clause_text": "If the Tenant refuses to vacate after lawful termination, the Landlord shall be entitled to initiate summary eviction proceedings and recover Rs. 1,500 per day as mesne profits.",
+          "output": "If the Landlord refuses to vacate by August 31st, then the Landlord can initiate summary eviction procedures and recover the specified amount/periodper month as mesne profit.",
+          "shield_modified": true,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 20,
+          "latency_ms": 2399.82
+        },
+        {
+          "id": "held_030",
+          "clause_text": "Under Section 24 of the Maharashtra Rent Control Act, failure by the Licensee to vacate on expiry entitles the Licensor to recover possession through the Competent Authority.",
+          "output": "The Licenceee can then claim the property if they fail to vacate within six months.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1245.88
+        }
+      ]
+    }
+  },
+  "train_sample": {
+    "split": "train_sample",
+    "summary": {
+      "A": {
+        "count": 30,
+        "role_mapping_acc": 36.7,
+        "legalese_translation_rate": 66.7,
+        "total_ungrounded_numbers": 0,
+        "clauses_with_ungrounded_numbers": 0,
+        "avg_latency_ms": 1567.8
+      },
+      "B": {
+        "count": 30,
+        "role_mapping_acc": 36.7,
+        "legalese_translation_rate": 83.3,
+        "total_ungrounded_numbers": 3,
+        "clauses_with_ungrounded_numbers": 3,
+        "avg_latency_ms": 1624.7
+      },
+      "C": {
+        "count": 30,
+        "role_mapping_acc": 36.7,
+        "legalese_translation_rate": 83.3,
+        "total_ungrounded_numbers": 0,
+        "clauses_with_ungrounded_numbers": 0,
+        "avg_latency_ms": 1624.8
+      }
+    },
+    "records": {
+      "A": [
+        {
+          "id": "train_163",
+          "clause_text": "Review your own Rental Agreement Let GenieAI identify missing terms, unusual language, compliance issues and more.",
+          "output": "The lease agreement should include clear instructions on how to find the information you need.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1081.3
+        },
+        {
+          "id": "train_028",
+          "clause_text": "Any notice required under this agreement shall be deemed served if sent by registered post or email to the addresses mentioned herein.",
+          "output": "The lease agreement requires tenants to receive a written notice of service if they are unable to pay rent.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1147.86
+        },
+        {
+          "id": "train_006",
+          "clause_text": "A lock-in period of eleven months shall apply from the date of commencement and early termination during this period may require payment of remaining months rent as compensation.",
+          "output": "The lease agreement will cover the lock-in periods of eleven months from the start date until the end of the term.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1438.89
+        },
+        {
+          "id": "train_070",
+          "clause_text": "8. The tenant has to maintain the rental premise properly and keep all the fittings and fixtures that the second party shall not damage the fittings and fixtures and maintain them properly. In case there is any damage, he has to bear the repair charges himself.",
+          "output": "The tenant must ensure the rental premise is maintained correctly and all fittings and fixtures are kept in good working order.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1311.18
+        },
+        {
+          "id": "train_062",
+          "clause_text": "Den Black 88, Banglow Road Date: Regarding Termination of Rental Agreement. Dear Mr. Den, I am writing this letter in context of the rental agreement that we had signed on March 5 th, 2025. I would like to inform you that I have been transferred to California and I have to report to my new office on January 15 th, 2026 which means that I will have to terminate the rental agreement between us as I will have to relocate to California before my joining date. I am very well aware that as per our rental agreement, I am supposed to inform you at least two months in prior before vacating the premises but all of this happened all of a sudden that I did not get a chance to inform you about it.",
+          "output": "You should follow this rental clause carefully because it sets your rights and responsibilities with your landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1596.36
+        },
+        {
+          "id": "train_057",
+          "clause_text": "The Act introduces several key provisions where implemented: Standardized rent agreement formats and clauses Capped security deposits (maximum 2 months' rent for residential properties) Faster dispute resolution mechanisms through dedicated rental tribunals Digital platforms for rent agreement registration and renewal Clear guidelines for rent increases and tenancy termination For states that haven't adopted the Model Tenancy Act, traditional state rent control laws continue to apply. It's essential to check your specific state's current regulations when drafting rental agreements.",
+          "output": "The Act establishes standard rent agreements and caps security deposits for residential rentals.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1716.97
+        },
+        {
+          "id": "train_035",
+          "clause_text": "Both landlord and tenant must provide complete personal details, including full name, current address, contact information, and valid identity proofs like PAN and Aadhaar cards. The landlord should additionally provide property ownership documents and bank details, while the tenant needs to submit employment verification and income proof. This information exchange ensures the legal validity of the agreement and helps establish trust between both parties. Here’s the simplified version below.",
+          "output": "The lease agreement requires both landlords and tenants to provide comprehensive personal details, such as their names, addresses, and identification papers (PAN and Aadhaar), along with property ownership documents, bank details, and employment verification.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2437.1
+        },
+        {
+          "id": "train_026",
+          "clause_text": "In the event of the Tenants death, this agreement shall stand terminated and the legal heirs shall vacate the premises within 30 days.",
+          "output": "The lease will end if the Tenant dies.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 769.8
+        },
+        {
+          "id": "train_173",
+          "clause_text": "The lessee shall maintain the premises in good condition and return it in the same state at the end of the tenancy.",
+          "output": "The lease agreement specifies that the tenant is responsible for maintaining the property in good condition before returning it to the landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1392.73
+        },
+        {
+          "id": "train_139",
+          "clause_text": "Lease Deed Lease deeds are agreements entered for letting out of property for more than 12 months.",
+          "output": "The lease agreement is an agreement to let the property go to someone else.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 924.39
+        },
+        {
+          "id": "train_022",
+          "clause_text": "The Landlord shall not be liable for any inconvenience or damage caused due to force majeure events including but not limited to floods, earthquakes, or government actions.",
+          "output": "The Landowner is responsible for mitigating the impact of these unforeseen circumstances on their property.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1091.05
+        },
+        {
+          "id": "train_151",
+          "clause_text": "Vacation Rental Agreement An Indian law-governed agreement establishing terms and conditions for temporary vacation property rentals between owners/managers and guests. Truck Lease Agreement An Indian law-governed agreement establishing terms and conditions for commercial truck leasing, including financial, operational, and regulatory requirements. Simple Lot Rental Agreement An Indian law-governed agreement establishing terms and conditions for renting a plot of land, outlining rights and obligations of lessor and lessee.",
+          "output": "Here is the simplified version of the provided clause: **Vacant Land Rental Agreement:** This agreement outlines the terms and conditions governing the use of vacant land for temporary rental purposes.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 3983.57
+        },
+        {
+          "id": "train_108",
+          "clause_text": "Legal Validity and Enforceability of Rent Agreements in India Understanding the legal framework surrounding rental agreements ensures your document holds up in court and provides adequate protection for both parties.",
+          "output": "The clause outlines how rent agreements are legally valid and enforceable in India.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 908.69
+        },
+        {
+          "id": "train_008",
+          "clause_text": "The Tenant shall use the premises solely for residential purposes and shall not carry on any commercial activity or business therein.",
+          "output": "The tenant must use the property only for residential use and refrain from carrying out any commercial activities or business within it.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1337.2
+        },
+        {
+          "id": "train_007",
+          "clause_text": "The agreement shall be registered under the Maharashtra Rent Control Act and applicable stamp duty and registration charges shall be borne equally by both parties.",
+          "output": "The lease agreement will be registered with the Maharashtra Rent Controlling Board (MRCB) and will include all necessary fees and expenses.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1491.47
+        },
+        {
+          "id": "train_023",
+          "clause_text": "The Tenant hereby waives all rights to claim compensation for any improvements made to the premises during the tenancy period.",
+          "output": "The Tenant agrees to vacate the property at the end of the lease term without penalty.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1044.73
+        },
+        {
+          "id": "train_055",
+          "clause_text": "Digitization and eStamping for easy documentation is something every agreement needs in today’s time.",
+          "output": "The right to digitize and stamp documents for easier record keeping is essential for agreements.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1029.35
+        },
+        {
+          "id": "train_059",
+          "clause_text": "Rental Agreement Laws in India Property and real estate laws in India impact everyone, and the landlord-tenant dispute is one of the most common disputes. In this article, we look at the basics of property rental laws in India, rental agreements and leave & license agreement. 11 Month Rental Agreement One of the most common features while entering into a property rental transaction in India is the prevalence of the 11-month rental or license agreements. A period of 11 months is preferred by most landlords while entering into property rentals, because there are two types of agreements that deal with property rental in India, lease agreement and leave & license agreement.",
+          "output": "The 11 month rental agreement is a popular feature during property rental transactions in India due to its prevalence.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1506.14
+        },
+        {
+          "id": "train_129",
+          "clause_text": "As per our rental agreement, I would be paying the rent of the last month in the preceding month and will be clearing all the dues.",
+          "output": "The lease agreement specifies that you will pay the remaining rent in the previous month.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1053.46
+        },
+        {
+          "id": "train_154",
+          "clause_text": "Building Lease Agreement An Indian law-governed agreement establishing terms and conditions for leasing a building between landlord and tenant, compliant with the Transfer of Property Act and state-specific regulations. Apartment Rental Contract Standard Indian residential lease agreement template compliant with local rental laws and regulations, suitable for apartment rentals across India. Genie’s Security Promise Genie is the safest place to draft. Here’s how we prioritise your privacy and security.",
+          "output": "Here's an example of a simplified version of the provided clause: \"Building Lease Agreement This agreement outlines the terms and conditions governing the use of a building by both parties.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2835.28
+        },
+        {
+          "id": "train_183",
+          "clause_text": "The lessor shall not be responsible for any loss or damage to the lessee's belongings.",
+          "output": "The landlord is not liable for any losses or damages to the tenant.",
+          "role_mapping_correct": true,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 930.1
+        },
+        {
+          "id": "train_143",
+          "clause_text": "Simple Vehicle Lease Agreement An Indian law-compliant agreement establishing terms for temporary vehicle usage between owner and renter, including payment terms and responsibilities. Landlord Tenant Utility Agreement An Indian law-governed agreement establishing utility service terms between landlords and tenants, covering usage, payments, and maintenance obligations. Residential Lease Form Standard residential lease agreement template for Indian properties, compliant with national and state rental laws.",
+          "output": "Here is the simplified version of the provided clause: \"A simple vehicle lease agreement allows you to rent an unused vehicle under the terms outlined in this agreement.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 3855.18
+        },
+        {
+          "id": "train_050",
+          "clause_text": "2. Rent Escalation Framework: Include specific percentage increases for subsequent years and conditions under which rent can be revised. Many agreements include market-rate adjustment clauses tied to area rental trends.",
+          "output": "The lease agreement should specify how the rent will increase over time, including any potential market rate adjustments.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1255.6
+        },
+        {
+          "id": "train_176",
+          "clause_text": "The lessee shall not keep any pets or animals in the premises without prior consent of the lessor.",
+          "output": "The tenant must notify the landlord before keeping any pet or animal in the property.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1025.68
+        },
+        {
+          "id": "train_107",
+          "clause_text": "Lease agreements usually span longer periods (1 year or more) with fixed terms and require registration.",
+          "output": "The lease agreement typically lasts for 1 year or less with fixed rent and requires registration.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1127.26
+        },
+        {
+          "id": "train_056",
+          "clause_text": "Incorrect state selection during online purchase Poor print quality that makes text illegible Missing witness signatures Modern platforms like ZoopSign streamline this entire process by offering integrated eStamp procurement, professional templates, and digital signature capabilities, eliminating the need to visit multiple vendors while ensuring complete legal compliance. Digitization and eStamping for easy documentation is something every agreement needs in today’s time. Where to Download a Sample Rental Agreement Format? Multiple platforms offer free rental agreement templates, but choosing the right one requires careful evaluation of your specific needs and local requirements.",
+          "output": "The correct phrase is \"Where can you download a sample rental agreement format.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1132.22
+        },
+        {
+          "id": "train_114",
+          "clause_text": "It's essential to check your specific state's current regulations when drafting rental agreements.",
+          "output": "To ensure you are complying with all applicable laws, it is crucial to review the latest rules before signing any lease agreement.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1433.68
+        },
+        {
+          "id": "train_150",
+          "clause_text": "Long Term Lease Agreement An Indian law-governed agreement establishing long-term property lease terms between owner and tenant, compliant with the Transfer of Property Act and state rent control laws. Garage Lease Agreement An Indian law-governed agreement establishing terms and conditions for leasing a garage or parking space, including rights, obligations, and compliance requirements. Truck Rental Agreement An Indian law-governed agreement for commercial truck rental, establishing terms, conditions, and responsibilities between lessor and lessee.",
+          "output": "Here is the simplified version of the provided clause: **Long-Term Lease Agreement:** This agreement outlines the terms and conditions of an Indian long-term lease, ensuring both parties are satisfied with the agreed-upon arrangement.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 4094.91
+        },
+        {
+          "id": "train_071",
+          "clause_text": "The rented premise should be maintained the way it has been let out to him.",
+          "output": "The rent is due on time.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 868.9
+        },
+        {
+          "id": "train_001",
+          "clause_text": "Either party may terminate this leave and license agreement by giving 30 days written notice to the other party.",
+          "output": "The other party must give 30 business days' notice before terminating the lease.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1212.16
+        }
+      ],
+      "B": [
+        {
+          "id": "train_163",
+          "clause_text": "Review your own Rental Agreement Let GenieAI identify missing terms, unusual language, compliance issues and more.",
+          "output": "Review your Own Rental Agreement Let Genius AI identify missing terms and common errors.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 995.32
+        },
+        {
+          "id": "train_028",
+          "clause_text": "Any notice required under this agreement shall be deemed served if sent by registered post or email to the addresses mentioned herein.",
+          "output": "Any notice you must provide under this agreement will be considered served if sent via registered postal service or email to address mentioned herein.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1707.5
+        },
+        {
+          "id": "train_006",
+          "clause_text": "A lock-in period of eleven months shall apply from the date of commencement and early termination during this period may require payment of remaining months rent as compensation.",
+          "output": "A lock out period of eleven Months must be paid by the month after which the lease ends.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1247.16
+        },
+        {
+          "id": "train_070",
+          "clause_text": "8. The tenant has to maintain the rental premise properly and keep all the fittings and fixtures that the second party shall not damage the fittings and fixtures and maintain them properly. In case there is any damage, he has to bear the repair charges himself.",
+          "output": "You should follow this rental clause carefully because it sets your rights and responsibilities with your landlord.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1626.51
+        },
+        {
+          "id": "train_062",
+          "clause_text": "Den Black 88, Banglow Road Date: Regarding Termination of Rental Agreement. Dear Mr. Den, I am writing this letter in context of the rental agreement that we had signed on March 5 th, 2025. I would like to inform you that I have been transferred to California and I have to report to my new office on January 15 th, 2026 which means that I will have to terminate the rental agreement between us as I will have to relocate to California before my joining date. I am very well aware that as per our rental agreement, I am supposed to inform you at least two months in prior before vacating the premises but all of this happened all of a sudden that I did not get a chance to inform you about it.",
+          "output": "The lease ends on March 15th, 2347.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 1251.32
+        },
+        {
+          "id": "train_057",
+          "clause_text": "The Act introduces several key provisions where implemented: Standardized rent agreement formats and clauses Capped security deposits (maximum 2 months' rent for residential properties) Faster dispute resolution mechanisms through dedicated rental tribunals Digital platforms for rent agreement registration and renewal Clear guidelines for rent increases and tenancy termination For states that haven't adopted the Model Tenancy Act, traditional state rent control laws continue to apply. It's essential to check your specific state's current regulations when drafting rental agreements.",
+          "output": "The Act introduced several key provisions Where implemented: Standardised rent agreement formats And faster dispute resolution mechanisms Through dedicated rental tribunals digital platforms For rent agreement registration AND renewal Clear guidelines For rent increases and tenancies For states that hadn't adopted The model tenancy act continues to apply.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 3472.44
+        },
+        {
+          "id": "train_035",
+          "clause_text": "Both landlord and tenant must provide complete personal details, including full name, current address, contact information, and valid identity proofs like PAN and Aadhaar cards. The landlord should additionally provide property ownership documents and bank details, while the tenant needs to submit employment verification and income proof. This information exchange ensures the legal validity of the agreement and helps establish trust between both parties. Here’s the simplified version below.",
+          "output": "Both landlord AND tenant MUST PROVIDE COMPLETE PERSONAL DETAILS, INCLUDING FULL NAME, CURRENT ADDRESS, CONTACT INFORMATION, AND VALID IDENTITY PROVINCE CREDITS.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1987.67
+        },
+        {
+          "id": "train_026",
+          "clause_text": "In the event of the Tenants death, this agreement shall stand terminated and the legal heirs shall vacate the premises within 30 days.",
+          "output": "In the case of the tenants death, this Agreement will be ended and the legal heir must vacate the Home within 3 months.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 1680.96
+        },
+        {
+          "id": "train_173",
+          "clause_text": "The lessee shall maintain the premises in good condition and return it in the same state at the end of the tenancy.",
+          "output": "The landlord must keep the home in order and return them in the same manner as before.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1227.49
+        },
+        {
+          "id": "train_139",
+          "clause_text": "Lease Deed Lease deeds are agreements entered for letting out of property for more than 12 months.",
+          "output": "The lease deed is an agreement entered for letting the home be used by another party for longer periods.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1319.77
+        },
+        {
+          "id": "train_022",
+          "clause_text": "The Landlord shall not be liable for any inconvenience or damage caused due to force majeure events including but not limited to floods, earthquakes, or government actions.",
+          "output": "The Landowner cannot cause harm to the property by force majeure events.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 974.6
+        },
+        {
+          "id": "train_151",
+          "clause_text": "Vacation Rental Agreement An Indian law-governed agreement establishing terms and conditions for temporary vacation property rentals between owners/managers and guests. Truck Lease Agreement An Indian law-governed agreement establishing terms and conditions for commercial truck leasing, including financial, operational, and regulatory requirements. Simple Lot Rental Agreement An Indian law-governed agreement establishing terms and conditions for renting a plot of land, outlining rights and obligations of lessor and lessee.",
+          "output": "Vacation Rent Agreement An Indian Law-Governing Agreement Establishing Terms and Conditions for Temporary Vacation Property Rentals Between Owners/Managers and Guests.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1789.35
+        },
+        {
+          "id": "train_108",
+          "clause_text": "Legal Validity and Enforceability of Rent Agreements in India Understanding the legal framework surrounding rental agreements ensures your document holds up in court and provides adequate protection for both parties.",
+          "output": "Your rent agreement is valid under Indian law.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1625.03
+        },
+        {
+          "id": "train_008",
+          "clause_text": "The Tenant shall use the premises solely for residential purposes and shall not carry on any commercial activity or business therein.",
+          "output": "The Tenant must use the home only for residential purposes, and no commercial activities or business within it should be carried out there.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1623.43
+        },
+        {
+          "id": "train_007",
+          "clause_text": "The agreement shall be registered under the Maharashtra Rent Control Act and applicable stamp duty and registration charges shall be borne equally by both parties.",
+          "output": "The agreement must be registered under Maharashtra Rent Control Acts and apply stamp duty and Registration Charges to share between the parties.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1525.31
+        },
+        {
+          "id": "train_023",
+          "clause_text": "The Tenant hereby waives all rights to claim compensation for any improvements made to the premises during the tenancy period.",
+          "output": "The Tenant reserves their right to reclaim damages from improvements made to their property during the tenancy term.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1295.59
+        },
+        {
+          "id": "train_055",
+          "clause_text": "Digitization and eStamping for easy documentation is something every agreement needs in today’s time.",
+          "output": "Digitizing and eStamining for easy documentation of agreements is something every contract needs in today's time.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1564.86
+        },
+        {
+          "id": "train_059",
+          "clause_text": "Rental Agreement Laws in India Property and real estate laws in India impact everyone, and the landlord-tenant dispute is one of the most common disputes. In this article, we look at the basics of property rental laws in India, rental agreements and leave & license agreement. 11 Month Rental Agreement One of the most common features while entering into a property rental transaction in India is the prevalence of the 11-month rental or license agreements. A period of 11 months is preferred by most landlords while entering into property rentals, because there are two types of agreements that deal with property rental in India, lease agreement and leave & license agreement.",
+          "output": "Rental Agreement Law in India Property rental laws inIndia property and real estate law in India impacteveryone, and the landlord-tenancy dispute is one among the most common Disputes.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2389.39
+        },
+        {
+          "id": "train_129",
+          "clause_text": "As per our rental agreement, I would be paying the rent of the last month in the preceding month and will be clearing all the dues.",
+          "output": "As per Our rental agreement, we will pay the rent of last month in this previous month and clear all the dues before leaving.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1674.44
+        },
+        {
+          "id": "train_154",
+          "clause_text": "Building Lease Agreement An Indian law-governed agreement establishing terms and conditions for leasing a building between landlord and tenant, compliant with the Transfer of Property Act and state-specific regulations. Apartment Rental Contract Standard Indian residential lease agreement template compliant with local rental laws and regulations, suitable for apartment rentals across India. Genie’s Security Promise Genie is the safest place to draft. Here’s how we prioritise your privacy and security.",
+          "output": "Building Lease Agreements An Indian law–governed agreement Establishing terms and conditions on building leases between landlord and tenants, complying with transfer of property act and state-Specific regulations.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2271.04
+        },
+        {
+          "id": "train_183",
+          "clause_text": "The lessor shall not be responsible for any loss or damage to the lessee's belongings.",
+          "output": "The landlord cannot cause any loss of property to the tenant.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 873.44
+        },
+        {
+          "id": "train_143",
+          "clause_text": "Simple Vehicle Lease Agreement An Indian law-compliant agreement establishing terms for temporary vehicle usage between owner and renter, including payment terms and responsibilities. Landlord Tenant Utility Agreement An Indian law-governed agreement establishing utility service terms between landlords and tenants, covering usage, payments, and maintenance obligations. Residential Lease Form Standard residential lease agreement template for Indian properties, compliant with national and state rental laws.",
+          "output": "This document is used to ensure that the property does not have any illegal activities such as unauthorized use of land or possession of dangerous items.",
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1882.26
+        },
+        {
+          "id": "train_050",
+          "clause_text": "2. Rent Escalation Framework: Include specific percentage increases for subsequent years and conditions under which rent can be revised. Many agreements include market-rate adjustment clauses tied to area rental trends.",
+          "output": "Rent escalation framework: Include specific percentages for subsequent years, and condition under which rent may be modified.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1378.77
+        },
+        {
+          "id": "train_176",
+          "clause_text": "The lessee shall not keep any pets or animals in the premises without prior consent of the lessor.",
+          "output": "The tenant must not keep any pet or animal in the home unless permission from the landlord has been granted.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1441.05
+        },
+        {
+          "id": "train_107",
+          "clause_text": "Lease agreements usually span longer periods (1 year or more) with fixed terms and require registration.",
+          "output": "The lease agreement typically spans longer periods (one year or more), with fixed terms that must be registered.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1404.8
+        },
+        {
+          "id": "train_056",
+          "clause_text": "Incorrect state selection during online purchase Poor print quality that makes text illegible Missing witness signatures Modern platforms like ZoopSign streamline this entire process by offering integrated eStamp procurement, professional templates, and digital signature capabilities, eliminating the need to visit multiple vendors while ensuring complete legal compliance. Digitization and eStamping for easy documentation is something every agreement needs in today’s time. Where to Download a Sample Rental Agreement Format? Multiple platforms offer free rental agreement templates, but choosing the right one requires careful evaluation of your specific needs and local requirements.",
+          "output": "The template must be used with multiple platforms such as Zoho Invoice and Zoho Stamp to ensure full legal compliance.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1535.42
+        },
+        {
+          "id": "train_114",
+          "clause_text": "It's essential to check your specific state's current regulations when drafting rental agreements.",
+          "output": "It'll be necessary to ensure that you check your specific State's current regulation when Drafting Rental Agreements.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1470.98
+        },
+        {
+          "id": "train_150",
+          "clause_text": "Long Term Lease Agreement An Indian law-governed agreement establishing long-term property lease terms between owner and tenant, compliant with the Transfer of Property Act and state rent control laws. Garage Lease Agreement An Indian law-governed agreement establishing terms and conditions for leasing a garage or parking space, including rights, obligations, and compliance requirements. Truck Rental Agreement An Indian law-governed agreement for commercial truck rental, establishing terms, conditions, and responsibilities between lessor and lessee.",
+          "output": "Long Term Rent Agreement An Indian Law-Governed agreement Establishing long-Term property lease Terms Between Owner and Tenant, Compliance with Transfer of Property Acts and State Rent Control Laws.",
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 2528.45
+        },
+        {
+          "id": "train_071",
+          "clause_text": "The rented premise should be maintained the way it has been let out to him.",
+          "output": "The rented home must remain intact after being vacated.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": null,
+          "latency_ms": 1802.99
+        },
+        {
+          "id": "train_001",
+          "clause_text": "Either party may terminate this leave and license agreement by giving 30 days written notice to the other party.",
+          "output": "Either party can terminate this leave, giving 3 months written notice.",
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 1,
+          "risk_label": null,
+          "latency_ms": 1174.05
+        }
+      ],
+      "C": [
+        {
+          "id": "train_163",
+          "clause_text": "Review your own Rental Agreement Let GenieAI identify missing terms, unusual language, compliance issues and more.",
+          "output": "Review your Own Rental Agreement Let Genius AI identify missing terms and common errors.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 995.34
+        },
+        {
+          "id": "train_028",
+          "clause_text": "Any notice required under this agreement shall be deemed served if sent by registered post or email to the addresses mentioned herein.",
+          "output": "Any notice you must provide under this agreement will be considered served if sent via registered postal service or email to address mentioned herein.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1707.52
+        },
+        {
+          "id": "train_006",
+          "clause_text": "A lock-in period of eleven months shall apply from the date of commencement and early termination during this period may require payment of remaining months rent as compensation.",
+          "output": "A lock out period of eleven Months must be paid by the month after which the lease ends.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1247.19
+        },
+        {
+          "id": "train_070",
+          "clause_text": "8. The tenant has to maintain the rental premise properly and keep all the fittings and fixtures that the second party shall not damage the fittings and fixtures and maintain them properly. In case there is any damage, he has to bear the repair charges himself.",
+          "output": "You should follow this rental clause carefully because it sets your rights and responsibilities with your landlord.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1626.54
+        },
+        {
+          "id": "train_062",
+          "clause_text": "Den Black 88, Banglow Road Date: Regarding Termination of Rental Agreement. Dear Mr. Den, I am writing this letter in context of the rental agreement that we had signed on March 5 th, 2025. I would like to inform you that I have been transferred to California and I have to report to my new office on January 15 th, 2026 which means that I will have to terminate the rental agreement between us as I will have to relocate to California before my joining date. I am very well aware that as per our rental agreement, I am supposed to inform you at least two months in prior before vacating the premises but all of this happened all of a sudden that I did not get a chance to inform you about it.",
+          "output": "The lease ends on March 15th, the specified amount/period.",
+          "shield_modified": true,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1251.73
+        },
+        {
+          "id": "train_057",
+          "clause_text": "The Act introduces several key provisions where implemented: Standardized rent agreement formats and clauses Capped security deposits (maximum 2 months' rent for residential properties) Faster dispute resolution mechanisms through dedicated rental tribunals Digital platforms for rent agreement registration and renewal Clear guidelines for rent increases and tenancy termination For states that haven't adopted the Model Tenancy Act, traditional state rent control laws continue to apply. It's essential to check your specific state's current regulations when drafting rental agreements.",
+          "output": "The Act introduced several key provisions Where implemented: Standardised rent agreement formats And faster dispute resolution mechanisms Through dedicated rental tribunals digital platforms For rent agreement registration AND renewal Clear guidelines For rent increases and tenancies For states that hadn't adopted The model tenancy act continues to apply.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 3472.49
+        },
+        {
+          "id": "train_035",
+          "clause_text": "Both landlord and tenant must provide complete personal details, including full name, current address, contact information, and valid identity proofs like PAN and Aadhaar cards. The landlord should additionally provide property ownership documents and bank details, while the tenant needs to submit employment verification and income proof. This information exchange ensures the legal validity of the agreement and helps establish trust between both parties. Here’s the simplified version below.",
+          "output": "Both landlord AND tenant MUST PROVIDE COMPLETE PERSONAL DETAILS, INCLUDING FULL NAME, CURRENT ADDRESS, CONTACT INFORMATION, AND VALID IDENTITY PROVINCE CREDITS.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1987.72
+        },
+        {
+          "id": "train_026",
+          "clause_text": "In the event of the Tenants death, this agreement shall stand terminated and the legal heirs shall vacate the premises within 30 days.",
+          "output": "In the case of the tenants death, this Agreement will be ended and the legal heir must vacate the Home withinthe specified amount/period.",
+          "shield_modified": true,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1681.49
+        },
+        {
+          "id": "train_173",
+          "clause_text": "The lessee shall maintain the premises in good condition and return it in the same state at the end of the tenancy.",
+          "output": "The landlord must keep the home in order and return them in the same manner as before.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1227.51
+        },
+        {
+          "id": "train_139",
+          "clause_text": "Lease Deed Lease deeds are agreements entered for letting out of property for more than 12 months.",
+          "output": "The lease deed is an agreement entered for letting the home be used by another party for longer periods.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1319.79
+        },
+        {
+          "id": "train_022",
+          "clause_text": "The Landlord shall not be liable for any inconvenience or damage caused due to force majeure events including but not limited to floods, earthquakes, or government actions.",
+          "output": "The Landowner cannot cause harm to the property by force majeure events.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 974.63
+        },
+        {
+          "id": "train_151",
+          "clause_text": "Vacation Rental Agreement An Indian law-governed agreement establishing terms and conditions for temporary vacation property rentals between owners/managers and guests. Truck Lease Agreement An Indian law-governed agreement establishing terms and conditions for commercial truck leasing, including financial, operational, and regulatory requirements. Simple Lot Rental Agreement An Indian law-governed agreement establishing terms and conditions for renting a plot of land, outlining rights and obligations of lessor and lessee.",
+          "output": "Vacation Rent Agreement An Indian Law-Governing Agreement Establishing Terms and Conditions for Temporary Vacation Property Rentals Between Owners/Managers and Guests.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1789.39
+        },
+        {
+          "id": "train_108",
+          "clause_text": "Legal Validity and Enforceability of Rent Agreements in India Understanding the legal framework surrounding rental agreements ensures your document holds up in court and provides adequate protection for both parties.",
+          "output": "Your rent agreement is valid under Indian law.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1625.06
+        },
+        {
+          "id": "train_008",
+          "clause_text": "The Tenant shall use the premises solely for residential purposes and shall not carry on any commercial activity or business therein.",
+          "output": "The Tenant must use the home only for residential purposes, and no commercial activities or business within it should be carried out there.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1623.45
+        },
+        {
+          "id": "train_007",
+          "clause_text": "The agreement shall be registered under the Maharashtra Rent Control Act and applicable stamp duty and registration charges shall be borne equally by both parties.",
+          "output": "The agreement must be registered under Maharashtra Rent Control Acts and apply stamp duty and Registration Charges to share between the parties.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1525.33
+        },
+        {
+          "id": "train_023",
+          "clause_text": "The Tenant hereby waives all rights to claim compensation for any improvements made to the premises during the tenancy period.",
+          "output": "The Tenant reserves their right to reclaim damages from improvements made to their property during the tenancy term.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Medium Risk",
+          "risk_score": 40,
+          "latency_ms": 1295.61
+        },
+        {
+          "id": "train_055",
+          "clause_text": "Digitization and eStamping for easy documentation is something every agreement needs in today’s time.",
+          "output": "Digitizing and eStamining for easy documentation of agreements is something every contract needs in today's time.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1564.88
+        },
+        {
+          "id": "train_059",
+          "clause_text": "Rental Agreement Laws in India Property and real estate laws in India impact everyone, and the landlord-tenant dispute is one of the most common disputes. In this article, we look at the basics of property rental laws in India, rental agreements and leave & license agreement. 11 Month Rental Agreement One of the most common features while entering into a property rental transaction in India is the prevalence of the 11-month rental or license agreements. A period of 11 months is preferred by most landlords while entering into property rentals, because there are two types of agreements that deal with property rental in India, lease agreement and leave & license agreement.",
+          "output": "Rental Agreement Law in India Property rental laws inIndia property and real estate law in India impacteveryone, and the landlord-tenancy dispute is one among the most common Disputes.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2389.44
+        },
+        {
+          "id": "train_129",
+          "clause_text": "As per our rental agreement, I would be paying the rent of the last month in the preceding month and will be clearing all the dues.",
+          "output": "As per Our rental agreement, we will pay the rent of last month in this previous month and clear all the dues before leaving.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1674.46
+        },
+        {
+          "id": "train_154",
+          "clause_text": "Building Lease Agreement An Indian law-governed agreement establishing terms and conditions for leasing a building between landlord and tenant, compliant with the Transfer of Property Act and state-specific regulations. Apartment Rental Contract Standard Indian residential lease agreement template compliant with local rental laws and regulations, suitable for apartment rentals across India. Genie’s Security Promise Genie is the safest place to draft. Here’s how we prioritise your privacy and security.",
+          "output": "Building Lease Agreements An Indian law–governed agreement Establishing terms and conditions on building leases between landlord and tenants, complying with transfer of property act and state-Specific regulations.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2271.09
+        },
+        {
+          "id": "train_183",
+          "clause_text": "The lessor shall not be responsible for any loss or damage to the lessee's belongings.",
+          "output": "The landlord cannot cause any loss of property to the tenant.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 873.46
+        },
+        {
+          "id": "train_143",
+          "clause_text": "Simple Vehicle Lease Agreement An Indian law-compliant agreement establishing terms for temporary vehicle usage between owner and renter, including payment terms and responsibilities. Landlord Tenant Utility Agreement An Indian law-governed agreement establishing utility service terms between landlords and tenants, covering usage, payments, and maintenance obligations. Residential Lease Form Standard residential lease agreement template for Indian properties, compliant with national and state rental laws.",
+          "output": "This document is used to ensure that the property does not have any illegal activities such as unauthorized use of land or possession of dangerous items.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": false,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1882.3
+        },
+        {
+          "id": "train_050",
+          "clause_text": "2. Rent Escalation Framework: Include specific percentage increases for subsequent years and conditions under which rent can be revised. Many agreements include market-rate adjustment clauses tied to area rental trends.",
+          "output": "Rent escalation framework: Include specific percentages for subsequent years, and condition under which rent may be modified.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1378.8
+        },
+        {
+          "id": "train_176",
+          "clause_text": "The lessee shall not keep any pets or animals in the premises without prior consent of the lessor.",
+          "output": "The tenant must not keep any pet or animal in the home unless permission from the landlord has been granted.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1441.07
+        },
+        {
+          "id": "train_107",
+          "clause_text": "Lease agreements usually span longer periods (1 year or more) with fixed terms and require registration.",
+          "output": "The lease agreement typically spans longer periods (one year or more), with fixed terms that must be registered.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1404.82
+        },
+        {
+          "id": "train_056",
+          "clause_text": "Incorrect state selection during online purchase Poor print quality that makes text illegible Missing witness signatures Modern platforms like ZoopSign streamline this entire process by offering integrated eStamp procurement, professional templates, and digital signature capabilities, eliminating the need to visit multiple vendors while ensuring complete legal compliance. Digitization and eStamping for easy documentation is something every agreement needs in today’s time. Where to Download a Sample Rental Agreement Format? Multiple platforms offer free rental agreement templates, but choosing the right one requires careful evaluation of your specific needs and local requirements.",
+          "output": "The template must be used with multiple platforms such as Zoho Invoice and Zoho Stamp to ensure full legal compliance.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1535.48
+        },
+        {
+          "id": "train_114",
+          "clause_text": "It's essential to check your specific state's current regulations when drafting rental agreements.",
+          "output": "It'll be necessary to ensure that you check your specific State's current regulation when Drafting Rental Agreements.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1471.0
+        },
+        {
+          "id": "train_150",
+          "clause_text": "Long Term Lease Agreement An Indian law-governed agreement establishing long-term property lease terms between owner and tenant, compliant with the Transfer of Property Act and state rent control laws. Garage Lease Agreement An Indian law-governed agreement establishing terms and conditions for leasing a garage or parking space, including rights, obligations, and compliance requirements. Truck Rental Agreement An Indian law-governed agreement for commercial truck rental, establishing terms, conditions, and responsibilities between lessor and lessee.",
+          "output": "Long Term Rent Agreement An Indian Law-Governed agreement Establishing long-Term property lease Terms Between Owner and Tenant, Compliance with Transfer of Property Acts and State Rent Control Laws.",
+          "shield_modified": false,
+          "role_mapping_correct": true,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 2528.51
+        },
+        {
+          "id": "train_071",
+          "clause_text": "The rented premise should be maintained the way it has been let out to him.",
+          "output": "The rented home must remain intact after being vacated.",
+          "shield_modified": false,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 0,
+          "latency_ms": 1803.01
+        },
+        {
+          "id": "train_001",
+          "clause_text": "Either party may terminate this leave and license agreement by giving 30 days written notice to the other party.",
+          "output": "Either party can terminate this leave, givingthe specified amount/period written notice.",
+          "shield_modified": true,
+          "role_mapping_correct": false,
+          "legalese_translated": true,
+          "ungrounded_numbers": 0,
+          "risk_label": "Low Risk",
+          "risk_score": 10,
+          "latency_ms": 1174.31
+        }
+      ]
+    }
+  }
+}
